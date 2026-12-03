@@ -1,4 +1,4 @@
-# expense_note
+# JoeMint
 
 A new Flutter project.
 
